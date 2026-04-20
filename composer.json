@@ -1,0 +1,18 @@
+{
+  "name": "thuonglethi346-hub/kling_3_app",
+  "description": "Metadata package for https://www.kling-3.app.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.kling-3.app",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Backlink\\": "php/src/"
+    }
+  },
+  "keywords": [
+    "kling_3_app"
+  ]
+}
